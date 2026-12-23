@@ -26,6 +26,7 @@ date: 2026-12-22 17:30:00
     3. https://github.com/1molchuan/Trizano/tree/main
     4. https://github.com/cnidrs/symphony?utm_source=chatgpt.com
     5. https://github.com/stablyai/orca?utm_source=chatgpt.com
+    6. https://github.com/ersinkoc/phonebox/blob/main/docs/README.zh.md
 
 
 # 重点说下 ai coding 类的吧
